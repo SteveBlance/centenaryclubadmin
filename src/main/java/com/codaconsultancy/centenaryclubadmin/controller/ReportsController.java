@@ -52,7 +52,7 @@ public class ReportsController extends LifelineController {
     }
 
     private String allDrawsCSV() {
-        List<LotteryDraw> lotteryDraws = lotteryDrawService.fetchAllLotteryDraws();
+        List<LotteryDraw> lotteryDraws = lotteryDrawService.fetchAllLotteryDrawsDescendingOrder();
         StringBuilder drawsCSV = new StringBuilder();
         drawsCSV.append("Lottery date,Draw name,Winners").append("\n");
         SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy");

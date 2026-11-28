@@ -24,6 +24,10 @@ public class LotteryDrawService extends LifelineService {
         return lotteryDrawRepository.findAll();
     }
 
+    public List<LotteryDraw> fetchAllLotteryDrawsDescendingOrder() {
+        return lotteryDrawRepository.findAllByOrderByIdDesc();
+    }
+
     public LotteryDraw fetchLotteryDraw(Long id) {
         return lotteryDrawRepository.findById(id).orElse(null);
     }
